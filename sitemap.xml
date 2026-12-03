@@ -1,23 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org">
-  <url>
-    <loc>https://catcul.run.place/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://catcul.run.place/terms.html</loc>
-    <lastmod>2026-12-03</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://catcul.run.place/privacy.html</loc>
-    <lastmod>2026-12-03</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://catcul.run.place</loc>
-    <lastmod>2026-12-03</lastmod>
-    <priority>0.5</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://catcul.run.place/</loc></url>
+  <url><loc>https://catcul.run.place/signup.html</loc></url>
+  <url><loc>https://catcul.run.place/signin.html</loc></url>
+  <url><loc>https://catcul.run.place/help.html</loc></url>
+  <url><loc>https://catcul.run.place/guide.html</loc></url>
+  <url><loc>https://catcul.run.place/tutorial.html</loc></url>
+  <url><loc>https://catcul.run.place/terms.html</loc></url>
+  <url><loc>https://catcul.run.place/privacy.html</loc></url>
+  <url><loc>https://catcul.run.place/refund.html</loc></url>
 </urlset>

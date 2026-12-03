@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://sitemaps.org">
   <url>
-    <loc>https://catcul.run.place</loc>
+    <loc>https://catcul.run.place/</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
   </url>
@@ -12,6 +12,11 @@
   </url>
   <url>
     <loc>https://catcul.run.place/privacy.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://catcul.run.place</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.5</priority>
   </url>
